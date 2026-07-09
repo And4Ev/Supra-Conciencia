@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor resultado">
+        
+        <h1>Registro completado</h1>
+
+            <div class="cuadro-datos">
+                <p><strong>Nombre:</strong> <%= nombre %></p>
+                <p><strong>Email:</strong> <%= email %></p>
+                <p><strong>Edad:</strong> <%= edad %></p>
+                <p><strong>Ciudad:</strong> <%= ciudad %></p>
+                <p><strong>Intereses:</strong>
+
+                <% if (intereses && intereses.length) {
+                    intereses.forEach (i => {  %>
+                     <%= i %> <span> | </span>
+                    <% }) %> 
+                </p>
+                <% } else { %> 
+                <p>sin intereses</p>
+                <% } %> 
+            </div>
+
+        <div class="link volver">
+            <p><a href="/login">Ir a Login</a></p>
+            <p><a href="/form-registro">Volver al formulario</a></p>
+            <p><a href="/">Volver a Inicio</a></p>
+        </div>
+
+    </div>
+    
+</body>
+</html>

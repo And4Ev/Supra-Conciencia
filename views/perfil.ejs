@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor perfil">
+
+        <h1>Hola, <%= user.nombre %></h1>
+        <p>Bienvenido a tu perfil</p>
+
+            <form method="POST" action="/logout">
+                <button>Cerrar sesión</button>
+            </form>
+            <div class="link volver">
+                <p><a href="/">Volver al Inicio</a></p>
+            </div>
+    </div>
+    
+</body>
+</html>

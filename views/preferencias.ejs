@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preferencias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="<%= preferencia === 'oscuro' ? 'oscuro': 'claro' %>">
+    
+    <div class="contenedor preferencias">
+        <h1>Estas en modo: <%= preferencia %></h1>
+        
+        <form method="POST">
+            <p>Seleccione una opción:</p>
+
+                <label>
+                    <input type="radio" name="tema" value="claro" <%= preferencia === 'claro' ? 'checked' : '' %> >Tema claro
+                </label>
+                <label>
+                    <input type="radio" name="tema" value="oscuro" <%= preferencia === 'oscuro' ? 'checked' : '' %> >Tema oscuro
+                </label>
+                <button>Guardar selección</button>
+        </form>
+
+        <div class="link volver">
+            <p><a href="/borrar-preferencias">Borrar cookies</a></p>
+            <p><a href="/">Volver a Inicio</a></p>
+        </div>
+    </div>
+    
+
+
+</body>
+</html>

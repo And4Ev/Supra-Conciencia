@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="contenedor carrito">
+        <div class="cuadro-datos">
+            <h1>Carrito</h1>
+
+            <% if (sesion && sesion.length) { %>
+                <h3>Reserva realizada con exito!</h3>
+                <ul>
+                    <% sesion.forEach (i => {  %>
+                <li> <%= i %> </li>
+                <% }) %> 
+            </ul>
+            <% } else { %> 
+                <p style="margin: 50px;">No has hecho ninguna reserva</p>
+            <% } %> 
+        </div>
+        <div class=" link volver">
+            <p><a href="/sesiones">Cambiar reserva</a></p>
+            <p><a href="/">Volver a Inicio</a></p>
+        </div>
+    </div>
+
+</body>
+
+</html>

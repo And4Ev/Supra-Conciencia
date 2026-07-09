@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesiones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor sesiones">
+        <h1>Apuntate a nuestras sesiones</h1>      
+
+        <form action="/sesiones" method="POST">
+        
+                <label class="card-sesion">
+                    <input type="checkbox" name="sesion" value="El Observador Silencioso" "<%= (sesion || []).includes('El Observador Silencioso') ? "checked" : '' %> />
+                    <div class="info">
+                        <h3>El Observador Silencioso</h3>
+                        <p>Nivel 1: Desidentificación del ego primario</p>
+                        <span>70€</span>
+                    </div>   
+                </label>
+                <label class="card-sesion">
+                    <input type="checkbox" name="sesion" value="Punto Cero" "<%= (sesion || []).includes('Punto Cero') ? "checked" : '' %> />
+                    <div class="info">
+                        <h3>Punto Cero</h3>
+                        <p>Nivel 2: Manifestación desde el vacío cuántico.</p>
+                        <span>80€</span>
+                    </div>   
+                </label>
+                <label class="card-sesion">
+                    <input type="checkbox" name="sesion" value="Sincronía Noosférica" "<%= (sesion || []).includes('Sincronía Noosférica') ? "checked" : '' %> />
+                    <div class="info">
+                        <h3>Sincronía Noosférica</h3>
+                        <p>Nivel 3: Conexión con la red global.</p>
+                        <span>60€</span>
+                    </div>   
+                </label>
+
+            <button type="submit" class="btn-confirmar">Ver Selección</button> 
+        </form>
+        <div class="link volver">
+            <p><a href="/">Volver a Inicio</a></p>
+        </div>
+    </div>      
+</body>
+</html>

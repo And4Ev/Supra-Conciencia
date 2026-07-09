@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sueños Valenti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="orbital-container">
+        <div class="center-content">
+          <h1>Sueños Valenti</h1>
+          <p>Sesiones grupales para conectar con la supraconciencia</p>
+        </div>
+        <div class="orbit">
+            <div class="orbit-rotation">
+              <a href="/login"><span class="nav-item top">Login</span></a>
+              <a href="/form-registro"><span class="nav-item right">Registro</span></a>
+              <a href="/preferencias"><span class="nav-item bottom">Preferencias</span></a>
+              <a href="/sesiones"><span class="nav-item left">Sesiones</span></a>
+            </div>
+        </div>      
+    </header>
+    <script>
+        const orbit = document.querySelector('.orbit-rotation');
+      
+        orbit.addEventListener('mouseenter', () => {
+          orbit.style.animationPlayState = 'paused';
+        });
+      
+        orbit.addEventListener('mouseleave', () => {
+          orbit.style.animationPlayState = 'running';
+        });
+      </script>
+</body>
+</html>
